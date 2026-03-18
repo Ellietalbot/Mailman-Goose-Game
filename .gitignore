@@ -1,0 +1,14 @@
+# Godot 4+
+.import/
+.export/
+.export.cfg
+*.translation
+
+# Mono / C#
+.mono/
+data_*/
+
+# OS junk
+.DS_Store# Godot 4+ specific ignores
+.godot/
+/android/

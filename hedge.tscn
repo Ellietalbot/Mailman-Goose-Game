@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dlcmsj1qil4s1"]
+
+[ext_resource type="Script" uid="uid://cx51d5pa4potw" path="res://hedge.gd" id="1_7i634"]
+[ext_resource type="Texture2D" uid="uid://clocyxo6ph6eg" path="res://art/hedge.png" id="2_b8b7q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d7y6x"]
+size = Vector2(219, 547)
+
+[node name="Hedge" type="StaticBody2D" unique_id=75312623]
+script = ExtResource("1_7i634")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1409970179]
+texture = ExtResource("2_b8b7q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=291633743]
+position = Vector2(-17, 268)
+shape = SubResource("RectangleShape2D_d7y6x")

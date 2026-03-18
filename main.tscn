@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b47i3n754dcif"]
+
+[ext_resource type="Script" uid="uid://b5yys2o5giigr" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bpy0nop7gbuyj" path="res://mail.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cikmqumvahnpf" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://c1xt8c4x37tyb" path="res://art/background.png" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://51ppm8b5qfxr" path="res://floor.tscn" id="5_5vw27"]
+[ext_resource type="AudioStream" uid="uid://cxu8q7nme6ghc" path="res://art/Glitter Blast.mp3" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://doeft4d1ds7n3" path="res://bench.tscn" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://dlcmsj1qil4s1" path="res://hedge.tscn" id="7_272bh"]
+
+[node name="Node" type="Node" unique_id=91220995]
+script = ExtResource("1_0xm2m")
+mail_scene = ExtResource("2_1bvp3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=861967694]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_1bvp3")
+
+[node name="player" parent="." unique_id=1595434367 instance=ExtResource("2_h2yge")]
+z_index = 1
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1736604464]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Score: 0"
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=1960621259]
+stream = ExtResource("5_lquwl")
+volume_db = -1.458
+
+[node name="Bench" parent="." unique_id=1222497482 instance=ExtResource("6_7mycd")]
+
+[node name="Hedge" parent="." unique_id=364919340 instance=ExtResource("7_272bh")]
+
+[node name="floor" parent="." unique_id=843656770 instance=ExtResource("5_5vw27")]

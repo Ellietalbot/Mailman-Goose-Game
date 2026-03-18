@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://doeft4d1ds7n3"]
+
+[ext_resource type="Script" uid="uid://b7qbnoldldh18" path="res://bench.gd" id="1_yj3it"]
+[ext_resource type="Texture2D" uid="uid://brrew3ux6wtp1" path="res://art/bench.png" id="2_lps7h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a5qnj"]
+size = Vector2(273, 678)
+
+[node name="Bench" type="StaticBody2D" unique_id=1282483866 groups=["wall"]]
+z_index = 1
+script = ExtResource("1_yj3it")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1117381829]
+texture = ExtResource("2_lps7h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=358204123]
+position = Vector2(7, 196)
+shape = SubResource("RectangleShape2D_a5qnj")

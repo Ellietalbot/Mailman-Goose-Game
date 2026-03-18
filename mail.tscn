@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://bpy0nop7gbuyj"]
+
+[ext_resource type="Texture2D" uid="uid://dv5fbmkp3001c" path="res://art/letter1.png" id="1_uuyos"]
+[ext_resource type="Script" uid="uid://c28omha721s4e" path="res://mail.gd" id="1_w61q5"]
+[ext_resource type="Texture2D" uid="uid://d2jqdgglyy2ha" path="res://art/letter2.png" id="2_w61q5"]
+[ext_resource type="Texture2D" uid="uid://b2q33flqs03gb" path="res://art/newspaper1.png" id="3_tlhq4"]
+[ext_resource type="Texture2D" uid="uid://ejlcr1u82hcp" path="res://art/newspaper2.png" id="4_t2b1e"]
+[ext_resource type="Texture2D" uid="uid://fve3qua5l1t" path="res://art/package1.png" id="5_l573x"]
+[ext_resource type="Texture2D" uid="uid://cdg2b0c81d1xf" path="res://art/package2.png" id="6_5334g"]
+[ext_resource type="Texture2D" uid="uid://si4vkes4bith" path="res://art/postcard.png" id="7_0sb3w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e77g1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uuyos")
+}],
+"loop": true,
+"name": &"letter1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_w61q5")
+}],
+"loop": true,
+"name": &"letter2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_tlhq4")
+}],
+"loop": true,
+"name": &"newspaper1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_t2b1e")
+}],
+"loop": true,
+"name": &"newspaper2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_l573x")
+}],
+"loop": true,
+"name": &"package1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_5334g")
+}],
+"loop": true,
+"name": &"package2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_0sb3w")
+}],
+"loop": true,
+"name": &"postcard",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tlhq4"]
+size = Vector2(252.2064, 19.873951)
+
+[node name="Area2D" type="Area2D" unique_id=1620992053]
+script = ExtResource("1_w61q5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1291207998]
+scale = Vector2(1.3287311, 1.3287311)
+sprite_frames = SubResource("SpriteFrames_e77g1")
+animation = &"letter1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=344182463]
+position = Vector2(2.9999976, 0.2999944)
+scale = Vector2(0.84851134, 8.6412735)
+shape = SubResource("RectangleShape2D_tlhq4")

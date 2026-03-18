@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cxu8q7nme6ghc"
+path="res://.godot/imported/Glitter Blast.mp3-65136113d36d78fafbabc63a091543ac.mp3str"
+
+[deps]
+
+source_file="res://art/Glitter Blast.mp3"
+dest_files=["res://.godot/imported/Glitter Blast.mp3-65136113d36d78fafbabc63a091543ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
