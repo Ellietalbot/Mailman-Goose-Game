@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var speed = 400
-@export var jump_force = -600
+@export var jump_force = -900
 @export var gravity = 1200
 var screen_size
 var current_animation = ""
@@ -15,10 +15,9 @@ func _physics_process(delta: float) -> void:
 	var direction = Vector2.ZERO
 	var is_running = false
 
-	# Apply gravity
+
 	velocity.y += gravity * delta
 
-	# Jump
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = jump_force
 

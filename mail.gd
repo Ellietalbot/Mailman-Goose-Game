@@ -29,4 +29,5 @@ func _on_body_entered(body) -> void:
 func _process(delta: float) -> void:
 	position.y += fall_speed * delta
 	if position.y > screen_size.y:
+		get_parent().mail_missed()
 		queue_free()
