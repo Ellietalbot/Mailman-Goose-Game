@@ -3,7 +3,7 @@ extends Node
 @export var mail_scene: PackedScene
 var score = 0
 var spawn_timer = 0
-var spawn_interval = 1.0
+var spawn_interval = 1.5
 var lives = 5
 
 func _ready() -> void:
@@ -33,7 +33,7 @@ func mail_missed() -> void:
 		game_over()
 		
 func mail_caught() -> void:
-	if score >= 10:
+	if score >= 100:
 		game_won()
 
 func game_won() -> void:
